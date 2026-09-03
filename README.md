@@ -12,7 +12,6 @@
 </p>
   
 
-
 # 🐛 ~ Why this configuration? :
 
 This i3wm configuration is designed to run even on the least powerful devices.<br>
